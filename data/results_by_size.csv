@@ -1,0 +1,433 @@
+case,building,kwp,upfront_cost_sar,self_consumption_pct,tariff,export_rule,npv_sar,payback_years,irr_pct,year1_net_benefit_sar
+A,Small villa,1,5635,99.9,2026,net billing,-1602,23,0.99,289
+A,Small villa,1,5635,99.9,2026,net metering (hypothetical),-1599,23,0.99,289
+A,Small villa,1,5635,99.9,2027,net billing,-773,19,2.61,345
+A,Small villa,1,5635,99.9,2027,net metering (hypothetical),-770,19,2.62,345
+A,Small villa,2,9660,87.6,2026,net billing,-2368,22,1.43,527
+A,Small villa,2,9660,87.6,2026,net metering (hypothetical),-1588,20,2.32,579
+A,Small villa,2,9660,87.6,2027,net billing,-905,18,3.06,624
+A,Small villa,2,9660,87.6,2027,net metering (hypothetical),71,16,4.07,690
+A,Small villa,3,13685,67.3,2026,net billing,-4740,25,0.24,657
+A,Small villa,3,13685,67.3,2026,net metering (hypothetical),-1577,19,2.84,868
+A,Small villa,3,13685,67.3,2027,net billing,-3048,21,1.68,770
+A,Small villa,3,13685,67.3,2027,net metering (hypothetical),911,16,4.64,1034
+A,Small villa,4,17710,54.1,2026,net billing,-7539,never,-0.78,759
+A,Small villa,4,17710,54.1,2026,net metering (hypothetical),-1566,18,3.11,1158
+A,Small villa,4,17710,54.1,2027,net billing,-5726,24,0.52,880
+A,Small villa,4,17710,54.1,2027,net metering (hypothetical),1752,15,4.95,1379
+A,Small villa,5,21735,45.1,2026,net billing,-10505,never,-1.56,850
+A,Small villa,5,21735,45.1,2026,net metering (hypothetical),-1555,18,3.29,1447
+A,Small villa,5,21735,45.1,2027,net billing,-8611,never,-0.39,977
+A,Small villa,5,21735,45.1,2027,net metering (hypothetical),2592,15,5.14,1724
+A,Small villa,6,25760,38.6,2026,net billing,-13583,never,-2.2,934
+A,Small villa,6,25760,38.6,2026,net metering (hypothetical),-1544,18,3.4,1737
+A,Small villa,6,25760,38.6,2027,net billing,-11638,never,-1.13,1063
+A,Small villa,6,25760,38.6,2027,net metering (hypothetical),3433,15,5.27,2069
+A,Small villa,7,29785,33.8,2026,net billing,-16700,never,-2.71,1014
+A,Small villa,7,29785,33.8,2026,net metering (hypothetical),-1533,17,3.49,2026
+A,Small villa,7,29785,33.8,2027,net billing,-14713,never,-1.72,1147
+A,Small villa,7,29785,33.8,2027,net metering (hypothetical),4273,15,5.36,2413
+A,Small villa,8,33810,30.1,2026,net billing,-19845,never,-3.13,1093
+A,Small villa,8,33810,30.1,2026,net metering (hypothetical),-1522,17,3.55,2315
+A,Small villa,8,33810,30.1,2027,net billing,-17824,never,-2.2,1228
+A,Small villa,8,33810,30.1,2027,net metering (hypothetical),5113,15,5.43,2758
+A,Small villa,9,37835,27.1,2026,net billing,-23030,never,-3.49,1170
+A,Small villa,9,37835,27.1,2026,net metering (hypothetical),-1511,17,3.6,2605
+A,Small villa,9,37835,27.1,2027,net billing,-20983,never,-2.62,1306
+A,Small villa,9,37835,27.1,2027,net metering (hypothetical),5954,14,5.49,3103
+A,Small villa,10,41860,24.6,2026,net billing,-26238,never,-3.8,1244
+A,Small villa,10,41860,24.6,2026,net metering (hypothetical),-1501,17,3.65,2894
+A,Small villa,10,41860,24.6,2027,net billing,-24172,never,-2.98,1382
+A,Small villa,10,41860,24.6,2027,net metering (hypothetical),6794,14,5.54,3448
+A,Small villa,11,45885,22.5,2026,net billing,-29455,never,-4.07,1318
+A,Small villa,11,45885,22.5,2026,net metering (hypothetical),-1490,17,3.68,3184
+A,Small villa,11,45885,22.5,2027,net billing,-27373,never,-3.29,1457
+A,Small villa,11,45885,22.5,2027,net metering (hypothetical),7635,14,5.57,3792
+A,Small villa,12,49910,20.8,2026,net billing,-32678,never,-4.3,1392
+A,Small villa,12,49910,20.8,2026,net metering (hypothetical),-1479,17,3.71,3473
+A,Small villa,12,49910,20.8,2027,net billing,-30582,never,-3.56,1532
+A,Small villa,12,49910,20.8,2027,net metering (hypothetical),8475,14,5.6,4137
+B,Mid villa,1,5635,100.0,2026,net billing,-1599,23,0.99,289
+B,Mid villa,1,5635,100.0,2026,net metering (hypothetical),-1599,23,0.99,289
+B,Mid villa,1,5635,100.0,2027,net billing,-770,19,2.62,345
+B,Mid villa,1,5635,100.0,2027,net metering (hypothetical),-770,19,2.62,345
+B,Mid villa,2,9660,99.7,2026,net billing,-1609,20,2.3,578
+B,Mid villa,2,9660,99.7,2026,net metering (hypothetical),-1588,20,2.32,579
+B,Mid villa,2,9660,99.7,2027,net billing,45,16,4.05,688
+B,Mid villa,2,9660,99.7,2027,net metering (hypothetical),71,16,4.07,690
+B,Mid villa,3,13685,92.6,2026,net billing,-2238,20,2.33,824
+B,Mid villa,3,13685,92.6,2026,net metering (hypothetical),-1577,19,2.84,868
+B,Mid villa,3,13685,92.6,2027,net billing,84,16,4.06,979
+B,Mid villa,3,13685,92.6,2027,net metering (hypothetical),911,16,4.64,1034
+B,Mid villa,4,17710,82.6,2026,net billing,-3708,21,1.83,1015
+B,Mid villa,4,17710,82.6,2026,net metering (hypothetical),-1566,18,3.11,1158
+B,Mid villa,4,17710,82.6,2027,net billing,-930,17,3.48,1200
+B,Mid villa,4,17710,82.6,2027,net metering (hypothetical),1752,15,4.95,1379
+B,Mid villa,5,21735,72.1,2026,net billing,-5946,22,1.1,1154
+B,Mid villa,5,21735,72.1,2026,net metering (hypothetical),-1555,18,3.29,1447
+B,Mid villa,5,21735,72.1,2027,net billing,-2905,19,2.64,1357
+B,Mid villa,5,21735,72.1,2027,net metering (hypothetical),2592,15,5.14,1724
+B,Mid villa,6,25760,63.5,2026,net billing,-8529,24,0.42,1271
+B,Mid villa,6,25760,63.5,2026,net metering (hypothetical),-1544,18,3.4,1737
+B,Mid villa,6,25760,63.5,2027,net billing,-5310,21,1.86,1485
+B,Mid villa,6,25760,63.5,2027,net metering (hypothetical),3433,15,5.27,2069
+B,Mid villa,7,29785,56.6,2026,net billing,-11279,never,-0.17,1376
+B,Mid villa,7,29785,56.6,2026,net metering (hypothetical),-1533,17,3.49,2026
+B,Mid villa,7,29785,56.6,2027,net billing,-7927,22,1.19,1600
+B,Mid villa,7,29785,56.6,2027,net metering (hypothetical),4273,15,5.36,2413
+B,Mid villa,8,33810,51.0,2026,net billing,-14162,never,-0.69,1472
+B,Mid villa,8,33810,51.0,2026,net metering (hypothetical),-1522,17,3.55,2315
+B,Mid villa,8,33810,51.0,2027,net billing,-10709,24,0.59,1703
+B,Mid villa,8,33810,51.0,2027,net metering (hypothetical),5113,15,5.43,2758
+B,Mid villa,9,37835,46.4,2026,net billing,-17105,never,-1.13,1565
+B,Mid villa,9,37835,46.4,2026,net metering (hypothetical),-1511,17,3.6,2605
+B,Mid villa,9,37835,46.4,2027,net billing,-13567,25,0.08,1801
+B,Mid villa,9,37835,46.4,2027,net metering (hypothetical),5954,14,5.49,3103
+B,Mid villa,10,41860,42.6,2026,net billing,-20121,never,-1.53,1652
+B,Mid villa,10,41860,42.6,2026,net metering (hypothetical),-1501,17,3.65,2894
+B,Mid villa,10,41860,42.6,2027,net billing,-16515,never,-0.37,1893
+B,Mid villa,10,41860,42.6,2027,net metering (hypothetical),6794,14,5.54,3448
+B,Mid villa,11,45885,39.2,2026,net billing,-23203,never,-1.89,1735
+B,Mid villa,11,45885,39.2,2026,net metering (hypothetical),-1490,17,3.68,3184
+B,Mid villa,11,45885,39.2,2027,net billing,-19547,never,-0.78,1979
+B,Mid villa,11,45885,39.2,2027,net metering (hypothetical),7635,14,5.57,3792
+B,Mid villa,12,49910,36.4,2026,net billing,-26310,never,-2.2,1817
+B,Mid villa,12,49910,36.4,2026,net metering (hypothetical),-1479,17,3.71,3473
+B,Mid villa,12,49910,36.4,2027,net billing,-22609,never,-1.15,2064
+B,Mid villa,12,49910,36.4,2027,net metering (hypothetical),8475,14,5.6,4137
+B,Mid villa,13,53935,34.0,2026,net billing,-29434,never,-2.48,1897
+B,Mid villa,13,53935,34.0,2026,net metering (hypothetical),-1468,17,3.73,3763
+B,Mid villa,13,53935,34.0,2027,net billing,-25693,never,-1.47,2147
+B,Mid villa,13,53935,34.0,2027,net metering (hypothetical),9316,14,5.63,4482
+B,Mid villa,14,57960,31.8,2026,net billing,-32570,never,-2.74,1977
+B,Mid villa,14,57960,31.8,2026,net metering (hypothetical),-1457,17,3.75,4052
+B,Mid villa,14,57960,31.8,2027,net billing,-28793,never,-1.76,2229
+B,Mid villa,14,57960,31.8,2027,net metering (hypothetical),10156,14,5.65,4827
+B,Mid villa,15,61985,30.0,2026,net billing,-35715,never,-2.96,2056
+B,Mid villa,15,61985,30.0,2026,net metering (hypothetical),-1446,17,3.77,4342
+B,Mid villa,15,61985,30.0,2027,net billing,-31903,never,-2.02,2310
+B,Mid villa,15,61985,30.0,2027,net metering (hypothetical),10997,14,5.67,5172
+B,Mid villa,16,66010,28.3,2026,net billing,-38869,never,-3.17,2134
+B,Mid villa,16,66010,28.3,2026,net metering (hypothetical),-1435,17,3.79,4631
+B,Mid villa,16,66010,28.3,2027,net billing,-35024,never,-2.26,2390
+B,Mid villa,16,66010,28.3,2027,net metering (hypothetical),11837,14,5.69,5516
+B,Mid villa,17,70035,26.9,2026,net billing,-42041,never,-3.35,2211
+B,Mid villa,17,70035,26.9,2026,net metering (hypothetical),-1424,17,3.8,4920
+B,Mid villa,17,70035,26.9,2027,net billing,-38168,never,-2.47,2469
+B,Mid villa,17,70035,26.9,2027,net metering (hypothetical),12677,14,5.71,5861
+B,Mid villa,18,74060,25.5,2026,net billing,-45230,never,-3.53,2287
+B,Mid villa,18,74060,25.5,2026,net metering (hypothetical),-1413,17,3.81,5210
+B,Mid villa,18,74060,25.5,2027,net billing,-41333,never,-2.68,2547
+B,Mid villa,18,74060,25.5,2027,net metering (hypothetical),13518,14,5.72,6206
+B,Mid villa,19,78085,24.3,2026,net billing,-48433,never,-3.69,2362
+B,Mid villa,19,78085,24.3,2026,net metering (hypothetical),-1402,17,3.82,5499
+B,Mid villa,19,78085,24.3,2027,net billing,-44516,never,-2.87,2623
+B,Mid villa,19,78085,24.3,2027,net metering (hypothetical),14358,14,5.73,6551
+B,Mid villa,20,82110,23.2,2026,net billing,-51645,never,-3.84,2437
+B,Mid villa,20,82110,23.2,2026,net metering (hypothetical),-1391,17,3.83,5789
+B,Mid villa,20,82110,23.2,2027,net billing,-47711,never,-3.04,2699
+B,Mid villa,20,82110,23.2,2027,net metering (hypothetical),15199,14,5.74,6895
+B,Mid villa,21,86135,22.2,2026,net billing,-54863,never,-3.98,2511
+B,Mid villa,21,86135,22.2,2026,net metering (hypothetical),-1380,17,3.84,6078
+B,Mid villa,21,86135,22.2,2027,net billing,-50912,never,-3.2,2774
+B,Mid villa,21,86135,22.2,2027,net metering (hypothetical),16039,14,5.75,7240
+B,Mid villa,22,90160,21.2,2026,net billing,-58086,never,-4.11,2584
+B,Mid villa,22,90160,21.2,2026,net metering (hypothetical),-1369,17,3.85,6368
+B,Mid villa,22,90160,21.2,2027,net billing,-54119,never,-3.35,2849
+B,Mid villa,22,90160,21.2,2027,net metering (hypothetical),16880,14,5.76,7585
+B,Mid villa,23,94185,20.4,2026,net billing,-61313,never,-4.23,2658
+B,Mid villa,23,94185,20.4,2026,net metering (hypothetical),-1358,17,3.86,6657
+B,Mid villa,23,94185,20.4,2027,net billing,-57333,never,-3.5,2923
+B,Mid villa,23,94185,20.4,2027,net metering (hypothetical),17720,14,5.77,7930
+B,Mid villa,24,98210,19.6,2026,net billing,-64543,never,-4.35,2731
+B,Mid villa,24,98210,19.6,2026,net metering (hypothetical),-1347,17,3.86,6946
+B,Mid villa,24,98210,19.6,2027,net billing,-60550,never,-3.63,2997
+B,Mid villa,24,98210,19.6,2027,net metering (hypothetical),18560,14,5.78,8274
+C,Large villa,1,5635,100.0,2026,net billing,-89,17,3.85,390
+C,Large villa,1,5635,100.0,2026,net metering (hypothetical),-89,17,3.85,390
+C,Large villa,1,5635,100.0,2027,net billing,740,15,5.25,445
+C,Large villa,1,5635,100.0,2027,net metering (hypothetical),740,15,5.25,445
+C,Large villa,2,9660,100.0,2026,net billing,1432,14,5.4,780
+C,Large villa,2,9660,100.0,2026,net metering (hypothetical),1432,14,5.4,780
+C,Large villa,2,9660,100.0,2027,net billing,3091,12,6.93,891
+C,Large villa,2,9660,100.0,2027,net metering (hypothetical),3091,12,6.93,891
+C,Large villa,3,13685,100.0,2026,net billing,2953,12,6.02,1170
+C,Large villa,3,13685,100.0,2026,net metering (hypothetical),2953,12,6.02,1170
+C,Large villa,3,13685,100.0,2027,net billing,5441,11,7.6,1336
+C,Large villa,3,13685,100.0,2027,net metering (hypothetical),5441,11,7.6,1336
+C,Large villa,4,17710,100.0,2026,net billing,4470,12,6.35,1560
+C,Large villa,4,17710,100.0,2026,net metering (hypothetical),4474,12,6.35,1561
+C,Large villa,4,17710,100.0,2027,net billing,7787,11,7.96,1782
+C,Large villa,4,17710,100.0,2027,net metering (hypothetical),7792,11,7.96,1782
+C,Large villa,5,21735,99.8,2026,net billing,5964,12,6.54,1949
+C,Large villa,5,21735,99.8,2026,net metering (hypothetical),5995,12,6.55,1951
+C,Large villa,5,21735,99.8,2027,net billing,10104,10,8.17,2225
+C,Large villa,5,21735,99.8,2027,net metering (hypothetical),10142,10,8.18,2227
+C,Large villa,6,25760,99.3,2026,net billing,7385,12,6.65,2332
+C,Large villa,6,25760,99.3,2026,net metering (hypothetical),7515,12,6.69,2341
+C,Large villa,6,25760,99.3,2027,net billing,12329,10,8.29,2662
+C,Large villa,6,25760,99.3,2027,net metering (hypothetical),12492,10,8.34,2673
+C,Large villa,7,29785,97.4,2026,net billing,8480,12,6.63,2694
+C,Large villa,7,29785,97.4,2026,net metering (hypothetical),9036,12,6.8,2731
+C,Large villa,7,29785,97.4,2027,net billing,14149,10,8.26,3072
+C,Large villa,7,29785,97.4,2027,net metering (hypothetical),14843,10,8.45,3118
+C,Large villa,8,33810,93.7,2026,net billing,8779,12,6.41,3003
+C,Large villa,8,33810,93.7,2026,net metering (hypothetical),10557,12,6.87,3121
+C,Large villa,8,33810,93.7,2027,net billing,15023,11,8.0,3419
+C,Large villa,8,33810,93.7,2027,net metering (hypothetical),17193,10,8.53,3564
+C,Large villa,9,37835,89.0,2026,net billing,8191,12,6.03,3252
+C,Large villa,9,37835,89.0,2026,net metering (hypothetical),11943,12,6.9,3496
+C,Large villa,9,37835,89.0,2027,net billing,14869,11,7.57,3698
+C,Large villa,9,37835,89.0,2027,net metering (hypothetical),19408,10,8.57,3993
+C,Large villa,10,41860,84.1,2026,net billing,6963,14,5.57,3454
+C,Large villa,10,41860,84.1,2026,net metering (hypothetical),13144,12,6.88,3860
+C,Large villa,10,41860,84.1,2027,net billing,13979,11,7.06,3922
+C,Large villa,10,41860,84.1,2027,net metering (hypothetical),21439,10,8.56,4414
+C,Large villa,11,45885,79.3,2026,net billing,5247,15,5.09,3626
+C,Large villa,11,45885,79.3,2026,net metering (hypothetical),14126,12,6.83,4210
+C,Large villa,11,45885,79.3,2027,net billing,12528,12,6.53,4112
+C,Large villa,11,45885,79.3,2027,net metering (hypothetical),23250,10,8.51,4819
+C,Large villa,12,49910,74.9,2026,net billing,3237,16,4.63,3775
+C,Large villa,12,49910,74.9,2026,net metering (hypothetical),15047,12,6.77,4560
+C,Large villa,12,49910,74.9,2027,net billing,10742,12,6.01,4276
+C,Large villa,12,49910,74.9,2027,net metering (hypothetical),25001,10,8.47,5224
+C,Large villa,13,53935,70.9,2026,net billing,1033,16,4.19,3915
+C,Large villa,13,53935,70.9,2026,net metering (hypothetical),15968,12,6.73,4911
+C,Large villa,13,53935,70.9,2027,net billing,8734,14,5.53,4429
+C,Large villa,13,53935,70.9,2027,net metering (hypothetical),26751,10,8.43,5630
+C,Large villa,14,57960,67.2,2026,net billing,-1317,17,3.78,4046
+C,Large villa,14,57960,67.2,2026,net metering (hypothetical),16876,12,6.69,5256
+C,Large villa,14,57960,67.2,2027,net billing,6555,15,5.08,4571
+C,Large villa,14,57960,67.2,2027,net metering (hypothetical),28489,10,8.39,6030
+C,Large villa,15,61985,63.9,2026,net billing,-3825,18,3.39,4168
+C,Large villa,15,61985,63.9,2026,net metering (hypothetical),17480,12,6.6,5567
+C,Large villa,15,61985,63.9,2027,net billing,4194,16,4.65,4703
+C,Large villa,15,61985,63.9,2027,net metering (hypothetical),29922,10,8.31,6397
+C,Large villa,16,66010,60.8,2026,net billing,-6425,18,3.02,4283
+C,Large villa,16,66010,60.8,2026,net metering (hypothetical),17717,12,6.48,5859
+C,Large villa,16,66010,60.8,2027,net billing,1722,16,4.25,4826
+C,Large villa,16,66010,60.8,2027,net metering (hypothetical),30989,10,8.2,6744
+C,Large villa,17,70035,58.1,2026,net billing,-9075,19,2.69,4395
+C,Large villa,17,70035,58.1,2026,net metering (hypothetical),17763,12,6.35,6149
+C,Large villa,17,70035,58.1,2027,net billing,-811,17,3.89,4946
+C,Large villa,17,70035,58.1,2027,net metering (hypothetical),31864,11,8.07,7089
+C,Large villa,18,74060,55.6,2026,net billing,-11770,20,2.38,4504
+C,Large villa,18,74060,55.6,2026,net metering (hypothetical),17774,12,6.23,6438
+C,Large villa,18,74060,55.6,2027,net billing,-3396,17,3.55,5062
+C,Large villa,18,74060,55.6,2027,net metering (hypothetical),32705,11,7.96,7434
+C,Large villa,19,78085,53.3,2026,net billing,-14503,20,2.09,4610
+C,Large villa,19,78085,53.3,2026,net metering (hypothetical),17785,12,6.12,6727
+C,Large villa,19,78085,53.3,2027,net billing,-6027,18,3.23,5176
+C,Large villa,19,78085,53.3,2027,net metering (hypothetical),33545,11,7.86,7779
+C,Large villa,20,82110,51.1,2026,net billing,-17302,21,1.81,4712
+C,Large villa,20,82110,51.1,2026,net metering (hypothetical),17796,12,6.02,7017
+C,Large villa,20,82110,51.1,2027,net billing,-8735,18,2.93,5284
+C,Large villa,20,82110,51.1,2027,net metering (hypothetical),34386,11,7.77,8124
+C,Large villa,21,86135,49.2,2026,net billing,-20165,21,1.55,4810
+C,Large villa,21,86135,49.2,2026,net metering (hypothetical),17807,14,5.93,7306
+C,Large villa,21,86135,49.2,2027,net billing,-11517,19,2.64,5387
+C,Large villa,21,86135,49.2,2027,net metering (hypothetical),35226,11,7.69,8468
+C,Large villa,22,90160,47.3,2026,net billing,-23087,22,1.31,4904
+C,Large villa,22,90160,47.3,2026,net metering (hypothetical),17818,14,5.85,7596
+C,Large villa,22,90160,47.3,2027,net billing,-14370,20,2.37,5485
+C,Large villa,22,90160,47.3,2027,net metering (hypothetical),36067,11,7.62,8813
+C,Large villa,23,94185,45.6,2026,net billing,-26045,23,1.07,4995
+C,Large villa,23,94185,45.6,2026,net metering (hypothetical),17829,14,5.78,7885
+C,Large villa,23,94185,45.6,2027,net billing,-17265,20,2.11,5581
+C,Large villa,23,94185,45.6,2027,net metering (hypothetical),36907,11,7.55,9158
+C,Large villa,24,98210,44.0,2026,net billing,-29025,23,0.85,5085
+C,Large villa,24,98210,44.0,2026,net metering (hypothetical),17840,14,5.71,8175
+C,Large villa,24,98210,44.0,2027,net billing,-20186,21,1.87,5675
+C,Large villa,24,98210,44.0,2027,net metering (hypothetical),37747,11,7.48,9503
+C,Large villa,25,102235,42.5,2026,net billing,-32017,24,0.64,5174
+C,Large villa,25,102235,42.5,2026,net metering (hypothetical),17851,14,5.64,8464
+C,Large villa,25,102235,42.5,2027,net billing,-23123,21,1.64,5768
+C,Large villa,25,102235,42.5,2027,net metering (hypothetical),38588,11,7.43,9847
+C,Large villa,26,106260,41.1,2026,net billing,-35023,24,0.44,5262
+C,Large villa,26,106260,41.1,2026,net metering (hypothetical),17862,14,5.58,8754
+C,Large villa,26,106260,41.1,2027,net billing,-26077,22,1.43,5859
+C,Large villa,26,106260,41.1,2027,net metering (hypothetical),39428,11,7.37,10192
+C,Large villa,27,110285,39.8,2026,net billing,-38039,25,0.25,5350
+C,Large villa,27,110285,39.8,2026,net metering (hypothetical),17873,14,5.53,9043
+C,Large villa,27,110285,39.8,2027,net billing,-29042,22,1.22,5950
+C,Large villa,27,110285,39.8,2027,net metering (hypothetical),40269,11,7.32,10537
+C,Large villa,28,114310,38.6,2026,net billing,-41061,25,0.08,5437
+C,Large villa,28,114310,38.6,2026,net metering (hypothetical),17884,14,5.48,9332
+C,Large villa,28,114310,38.6,2027,net billing,-32016,23,1.03,6040
+C,Large villa,28,114310,38.6,2027,net metering (hypothetical),41109,11,7.28,10882
+C,Large villa,29,118335,37.4,2026,net billing,-44088,never,-0.09,5524
+C,Large villa,29,118335,37.4,2026,net metering (hypothetical),17894,15,5.43,9622
+C,Large villa,29,118335,37.4,2027,net billing,-34996,23,0.84,6130
+C,Large villa,29,118335,37.4,2027,net metering (hypothetical),41950,11,7.23,11226
+C,Large villa,30,122360,36.3,2026,net billing,-47123,never,-0.25,5610
+C,Large villa,30,122360,36.3,2026,net metering (hypothetical),17905,15,5.39,9911
+C,Large villa,30,122360,36.3,2027,net billing,-37985,24,0.67,6220
+C,Large villa,30,122360,36.3,2027,net metering (hypothetical),42790,11,7.19,11571
+C,Large villa,31,126385,35.3,2026,net billing,-50168,never,-0.4,5696
+C,Large villa,31,126385,35.3,2026,net metering (hypothetical),17916,15,5.34,10201
+C,Large villa,31,126385,35.3,2027,net billing,-40986,24,0.5,6308
+C,Large villa,31,126385,35.3,2027,net metering (hypothetical),43630,11,7.15,11916
+C,Large villa,32,130410,34.4,2026,net billing,-53221,never,-0.54,5781
+C,Large villa,32,130410,34.4,2026,net metering (hypothetical),17927,15,5.3,10490
+C,Large villa,32,130410,34.4,2027,net billing,-43997,24,0.35,6396
+C,Large villa,32,130410,34.4,2027,net metering (hypothetical),44471,11,7.12,12261
+C,Large villa,33,134435,33.5,2026,net billing,-56284,never,-0.68,5865
+C,Large villa,33,134435,33.5,2026,net metering (hypothetical),17938,15,5.27,10780
+C,Large villa,33,134435,33.5,2027,net billing,-47020,25,0.19,6483
+C,Large villa,33,134435,33.5,2027,net metering (hypothetical),45311,11,7.08,12606
+C,Large villa,34,138460,32.6,2026,net billing,-59365,never,-0.82,5948
+C,Large villa,34,138460,32.6,2026,net metering (hypothetical),17949,15,5.23,11069
+C,Large villa,34,138460,32.6,2027,net billing,-50063,25,0.05,6569
+C,Large villa,34,138460,32.6,2027,net metering (hypothetical),46152,11,7.05,12950
+C,Large villa,35,142485,31.8,2026,net billing,-62464,never,-0.94,6030
+C,Large villa,35,142485,31.8,2026,net metering (hypothetical),17960,15,5.2,11358
+C,Large villa,35,142485,31.8,2027,net billing,-53127,never,-0.09,6653
+C,Large villa,35,142485,31.8,2027,net metering (hypothetical),46992,11,7.02,13295
+C,Large villa,36,146510,31.0,2026,net billing,-65573,never,-1.07,6112
+C,Large villa,36,146510,31.0,2026,net metering (hypothetical),17971,15,5.17,11648
+C,Large villa,36,146510,31.0,2027,net billing,-56204,never,-0.23,6737
+C,Large villa,36,146510,31.0,2027,net metering (hypothetical),47833,11,6.99,13640
+C,Large villa,37,150535,30.3,2026,net billing,-68693,never,-1.19,6192
+C,Large villa,37,150535,30.3,2026,net metering (hypothetical),17982,15,5.14,11937
+C,Large villa,37,150535,30.3,2027,net billing,-59292,never,-0.36,6819
+C,Large villa,37,150535,30.3,2027,net metering (hypothetical),48673,11,6.97,13985
+C,Large villa,38,154560,29.6,2026,net billing,-71829,never,-1.3,6272
+C,Large villa,38,154560,29.6,2026,net metering (hypothetical),17993,15,5.11,12227
+C,Large villa,38,154560,29.6,2027,net billing,-62399,never,-0.49,6901
+C,Large villa,38,154560,29.6,2027,net metering (hypothetical),49514,12,6.94,14329
+C,Large villa,39,158585,28.9,2026,net billing,-74979,never,-1.42,6350
+C,Large villa,39,158585,28.9,2026,net metering (hypothetical),18004,15,5.08,12516
+C,Large villa,39,158585,28.9,2027,net billing,-65524,never,-0.61,6981
+C,Large villa,39,158585,28.9,2027,net metering (hypothetical),50354,12,6.91,14674
+C,Large villa,40,162610,28.3,2026,net billing,-78140,never,-1.52,6428
+C,Large villa,40,162610,28.3,2026,net metering (hypothetical),18015,15,5.06,12806
+C,Large villa,40,162610,28.3,2027,net billing,-68661,never,-0.73,7061
+C,Large villa,40,162610,28.3,2027,net metering (hypothetical),51194,12,6.89,15019
+D,Supermarket,5,18900,100.0,2026,net billing,4872,9,11.01,2381
+D,Supermarket,5,18900,100.0,2026,net metering (hypothetical),4872,9,11.01,2381
+D,Supermarket,5,18900,100.0,2027,net billing,7354,8,12.47,2622
+D,Supermarket,5,18900,100.0,2027,net metering (hypothetical),7354,8,12.47,2622
+D,Supermarket,10,36400,100.0,2026,net billing,11143,8,11.56,4762
+D,Supermarket,10,36400,100.0,2026,net metering (hypothetical),11143,8,11.56,4762
+D,Supermarket,10,36400,100.0,2027,net billing,16109,8,13.06,5243
+D,Supermarket,10,36400,100.0,2027,net metering (hypothetical),16109,8,13.06,5243
+D,Supermarket,15,53900,100.0,2026,net billing,17415,8,11.75,7143
+D,Supermarket,15,53900,100.0,2026,net metering (hypothetical),17415,8,11.75,7143
+D,Supermarket,15,53900,100.0,2027,net billing,24863,7,13.27,7865
+D,Supermarket,15,53900,100.0,2027,net metering (hypothetical),24863,7,13.27,7865
+D,Supermarket,20,71400,100.0,2026,net billing,23687,8,11.85,9524
+D,Supermarket,20,71400,100.0,2026,net metering (hypothetical),23687,8,11.85,9524
+D,Supermarket,20,71400,100.0,2027,net billing,33618,7,13.37,10487
+D,Supermarket,20,71400,100.0,2027,net metering (hypothetical),33618,7,13.37,10487
+D,Supermarket,25,88900,100.0,2026,net billing,29924,8,11.9,11902
+D,Supermarket,25,88900,100.0,2026,net metering (hypothetical),29959,8,11.9,11905
+D,Supermarket,25,88900,100.0,2027,net billing,42333,7,13.43,13104
+D,Supermarket,25,88900,100.0,2027,net metering (hypothetical),42372,7,13.43,13108
+D,Supermarket,30,106400,98.6,2026,net billing,34337,8,11.75,14103
+D,Supermarket,30,106400,98.6,2026,net metering (hypothetical),36230,8,11.94,14286
+D,Supermarket,30,106400,98.6,2027,net billing,49023,7,13.26,15526
+D,Supermarket,30,106400,98.6,2027,net metering (hypothetical),51127,7,13.48,15730
+D,Supermarket,35,123900,96.2,2026,net billing,36466,8,11.43,16083
+D,Supermarket,35,123900,96.2,2026,net metering (hypothetical),42502,8,11.97,16668
+D,Supermarket,35,123900,96.2,2027,net billing,53175,8,12.92,17702
+D,Supermarket,35,123900,96.2,2027,net metering (hypothetical),59881,7,13.51,18352
+D,Supermarket,40,141400,93.7,2026,net billing,37321,9,11.09,17939
+D,Supermarket,40,141400,93.7,2026,net metering (hypothetical),48774,8,11.99,19049
+D,Supermarket,40,141400,93.7,2027,net billing,55910,8,12.55,19740
+D,Supermarket,40,141400,93.7,2027,net metering (hypothetical),68635,7,13.53,20973
+D,Supermarket,45,158900,90.7,2026,net billing,36308,9,10.69,19614
+D,Supermarket,45,158900,90.7,2026,net metering (hypothetical),55046,8,12.01,21430
+D,Supermarket,45,158900,90.7,2027,net billing,56570,8,12.12,21577
+D,Supermarket,45,158900,90.7,2027,net metering (hypothetical),77390,7,13.55,23595
+D,Supermarket,50,176400,87.7,2026,net billing,33966,9,10.27,21160
+D,Supermarket,50,176400,87.7,2026,net metering (hypothetical),61317,8,12.02,23811
+D,Supermarket,50,176400,87.7,2027,net billing,55753,8,11.67,23272
+D,Supermarket,50,176400,87.7,2027,net metering (hypothetical),86144,7,13.56,26217
+D,Supermarket,55,195500,84.8,2026,net billing,29165,9,9.77,22624
+D,Supermarket,55,195500,84.8,2026,net metering (hypothetical),65989,8,11.91,26192
+D,Supermarket,55,195500,84.8,2027,net billing,52383,8,11.13,24873
+D,Supermarket,55,195500,84.8,2027,net metering (hypothetical),93299,7,13.44,28838
+D,Supermarket,60,213000,82.2,2026,net billing,25210,10,9.41,24014
+D,Supermarket,60,213000,82.2,2026,net metering (hypothetical),72261,8,11.93,28573
+D,Supermarket,60,213000,82.2,2027,net billing,49774,9,10.74,26394
+D,Supermarket,60,213000,82.2,2027,net metering (hypothetical),102053,7,13.46,31460
+D,Supermarket,65,230500,79.6,2026,net billing,20434,10,9.06,25324
+D,Supermarket,65,230500,79.6,2026,net metering (hypothetical),78533,8,11.95,30954
+D,Supermarket,65,230500,79.6,2027,net billing,46254,9,10.37,27826
+D,Supermarket,65,230500,79.6,2027,net metering (hypothetical),110808,7,13.48,34081
+D,Supermarket,70,248000,77.1,2026,net billing,14745,10,8.72,26546
+D,Supermarket,70,248000,77.1,2026,net metering (hypothetical),84804,8,11.96,33335
+D,Supermarket,70,248000,77.1,2027,net billing,41718,9,9.99,29160
+D,Supermarket,70,248000,77.1,2027,net metering (hypothetical),119562,7,13.49,36703
+D,Supermarket,75,265500,74.7,2026,net billing,8325,10,8.38,27698
+D,Supermarket,75,265500,74.7,2026,net metering (hypothetical),91076,8,11.97,35716
+D,Supermarket,75,265500,74.7,2027,net billing,36370,9,9.63,30415
+D,Supermarket,75,265500,74.7,2027,net metering (hypothetical),128316,7,13.51,39325
+D,Supermarket,80,283000,72.4,2026,net billing,1076,11,8.05,28769
+D,Supermarket,80,283000,72.4,2026,net metering (hypothetical),97348,8,11.98,38097
+D,Supermarket,80,283000,72.4,2027,net billing,30102,10,9.27,31581
+D,Supermarket,80,283000,72.4,2027,net metering (hypothetical),137071,7,13.52,41946
+D,Supermarket,85,300500,70.1,2026,net billing,-7365,11,7.7,29724
+D,Supermarket,85,300500,70.1,2026,net metering (hypothetical),103620,8,11.99,40478
+D,Supermarket,85,300500,70.1,2027,net billing,22509,10,8.9,32619
+D,Supermarket,85,300500,70.1,2027,net metering (hypothetical),145825,7,13.53,44568
+D,Supermarket,90,318000,67.7,2026,net billing,-17068,11,7.34,30557
+D,Supermarket,90,318000,67.7,2026,net metering (hypothetical),109891,8,12.0,42859
+D,Supermarket,90,318000,67.7,2027,net billing,13513,10,8.51,33520
+D,Supermarket,90,318000,67.7,2027,net metering (hypothetical),154580,7,13.54,47190
+D,Supermarket,95,335500,65.3,2026,net billing,-27832,11,6.97,31287
+D,Supermarket,95,335500,65.3,2026,net metering (hypothetical),116163,8,12.01,45241
+D,Supermarket,95,335500,65.3,2027,net billing,3339,10,8.12,34308
+D,Supermarket,95,335500,65.3,2027,net metering (hypothetical),163334,7,13.55,49811
+D,Supermarket,100,353000,63.0,2026,net billing,-39443,12,6.61,31936
+D,Supermarket,100,353000,63.0,2026,net metering (hypothetical),122355,8,12.01,47583
+D,Supermarket,100,353000,63.0,2027,net billing,-7775,11,7.73,35004
+D,Supermarket,100,353000,63.0,2027,net metering (hypothetical),172008,7,13.55,52395
+E,Office/showroom,5,18900,93.6,2026,net billing,1028,10,8.66,2007
+E,Office/showroom,5,18900,93.6,2026,net metering (hypothetical),2198,10,9.39,2121
+E,Office/showroom,5,18900,93.6,2027,net billing,3354,9,10.1,2233
+E,Office/showroom,5,18900,93.6,2027,net metering (hypothetical),4681,9,10.9,2361
+E,Office/showroom,10,36400,83.7,2026,net billing,-434,11,7.85,3639
+E,Office/showroom,10,36400,83.7,2026,net metering (hypothetical),5369,9,9.75,4201
+E,Office/showroom,10,36400,83.7,2027,net billing,3743,10,9.23,4044
+E,Office/showroom,10,36400,83.7,2027,net metering (hypothetical),10334,8,11.31,4682
+E,Office/showroom,15,53900,75.1,2026,net billing,-5215,12,6.8,4944
+E,Office/showroom,15,53900,75.1,2026,net metering (hypothetical),7730,9,9.7,6192
+E,Office/showroom,15,53900,75.1,2027,net billing,407,11,8.09,5489
+E,Office/showroom,15,53900,75.1,2027,net metering (hypothetical),15178,8,11.28,6914
+E,Office/showroom,20,71400,68.7,2026,net billing,-11845,14,5.91,6073
+E,Office/showroom,20,71400,68.7,2026,net metering (hypothetical),9468,9,9.58,8129
+E,Office/showroom,20,71400,68.7,2027,net billing,-4976,11,7.14,6739
+E,Office/showroom,20,71400,68.7,2027,net metering (hypothetical),19399,8,11.17,9091
+E,Office/showroom,25,88900,63.7,2026,net billing,-19813,15,5.15,7070
+E,Office/showroom,25,88900,63.7,2026,net metering (hypothetical),10065,10,9.35,9942
+E,Office/showroom,25,88900,63.7,2027,net billing,-11852,12,6.33,7842
+E,Office/showroom,25,88900,63.7,2027,net metering (hypothetical),22478,9,10.96,11145
+E,Office/showroom,30,106400,59.2,2026,net billing,-28919,16,4.48,7961
+E,Office/showroom,30,106400,59.2,2026,net metering (hypothetical),8887,10,9.0,11565
+E,Office/showroom,30,106400,59.2,2027,net billing,-20027,14,5.61,8823
+E,Office/showroom,30,106400,59.2,2027,net metering (hypothetical),23783,9,10.62,13008
+E,Office/showroom,35,123900,55.3,2026,net billing,-38999,17,3.87,8750
+E,Office/showroom,35,123900,55.3,2026,net metering (hypothetical),6883,10,8.67,13144
+E,Office/showroom,35,123900,55.3,2027,net billing,-29299,15,4.97,9690
+E,Office/showroom,35,123900,55.3,2027,net metering (hypothetical),24262,9,10.3,14828
+E,Office/showroom,40,141400,52.0,2026,net billing,-49836,18,3.33,9462
+E,Office/showroom,40,141400,52.0,2026,net metering (hypothetical),4879,10,8.42,14723
+E,Office/showroom,40,141400,52.0,2027,net billing,-39403,16,4.39,10473
+E,Office/showroom,40,141400,52.0,2027,net metering (hypothetical),24741,9,10.07,16648
+E,Office/showroom,45,158900,49.1,2026,net billing,-61268,19,2.84,10119
+E,Office/showroom,45,158900,49.1,2026,net metering (hypothetical),2883,10,8.22,16308
+E,Office/showroom,45,158900,49.1,2027,net billing,-50163,17,3.86,11195
+E,Office/showroom,45,158900,49.1,2027,net metering (hypothetical),25227,9,9.88,18473
+E,Office/showroom,50,176400,46.4,2026,net billing,-73638,20,2.35,10667
+E,Office/showroom,50,176400,46.4,2026,net metering (hypothetical),1416,11,8.1,17955
+E,Office/showroom,50,176400,46.4,2027,net billing,-61950,18,3.35,11800
+E,Office/showroom,50,176400,46.4,2027,net metering (hypothetical),26242,9,9.77,20361
+E,Office/showroom,55,195500,44.0,2026,net billing,-88427,21,1.81,11157
+E,Office/showroom,55,195500,44.0,2026,net metering (hypothetical),-1483,11,7.91,19603
+E,Office/showroom,55,195500,44.0,2027,net billing,-76240,19,2.78,12338
+E,Office/showroom,55,195500,44.0,2027,net metering (hypothetical),25827,9,9.57,22249
+E,Office/showroom,60,213000,41.6,2026,net billing,-102164,22,1.36,11600
+E,Office/showroom,60,213000,41.6,2026,net metering (hypothetical),-1744,11,7.9,21422
+E,Office/showroom,60,213000,41.6,2027,net billing,-89565,20,2.31,12820
+E,Office/showroom,60,213000,41.6,2027,net metering (hypothetical),28048,9,9.57,24309

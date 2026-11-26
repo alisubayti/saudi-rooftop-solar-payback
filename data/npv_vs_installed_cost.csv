@@ -1,0 +1,568 @@
+case,case_label,size_role,kwp,vat_basis,installed_cost_per_kwp,npv_sar,point_type
+A,A  small villa,reference,5,VAT incl.,2622.0,13.62,curve
+A,A  small villa,reference,5,VAT incl.,2679.5,-273.88,curve
+A,A  small villa,reference,5,VAT incl.,2737.0,-561.38,curve
+A,A  small villa,reference,5,VAT incl.,2794.5,-848.88,curve
+A,A  small villa,reference,5,VAT incl.,2852.0,-1136.38,curve
+A,A  small villa,reference,5,VAT incl.,2909.5,-1423.88,curve
+A,A  small villa,reference,5,VAT incl.,2967.0,-1711.38,curve
+A,A  small villa,reference,5,VAT incl.,3024.5,-1998.88,curve
+A,A  small villa,reference,5,VAT incl.,3082.0,-2286.38,curve
+A,A  small villa,reference,5,VAT incl.,3139.5,-2573.88,curve
+A,A  small villa,reference,5,VAT incl.,3197.0,-2861.38,curve
+A,A  small villa,reference,5,VAT incl.,3254.5,-3148.88,curve
+A,A  small villa,reference,5,VAT incl.,3312.0,-3436.38,curve
+A,A  small villa,reference,5,VAT incl.,3369.5,-3723.88,curve
+A,A  small villa,reference,5,VAT incl.,3427.0,-4011.38,curve
+A,A  small villa,reference,5,VAT incl.,3484.5,-4298.88,curve
+A,A  small villa,reference,5,VAT incl.,3542.0,-4586.38,curve
+A,A  small villa,reference,5,VAT incl.,3599.5,-4873.88,curve
+A,A  small villa,reference,5,VAT incl.,3657.0,-5161.38,curve
+A,A  small villa,reference,5,VAT incl.,3714.5,-5448.88,curve
+A,A  small villa,reference,5,VAT incl.,3772.0,-5736.38,curve
+A,A  small villa,reference,5,VAT incl.,3829.5,-6023.88,curve
+A,A  small villa,reference,5,VAT incl.,3887.0,-6311.38,curve
+A,A  small villa,reference,5,VAT incl.,3944.5,-6598.88,curve
+A,A  small villa,reference,5,VAT incl.,4002.0,-6886.38,curve
+A,A  small villa,reference,5,VAT incl.,4059.5,-7173.88,curve
+A,A  small villa,reference,5,VAT incl.,4117.0,-7461.38,curve
+A,A  small villa,reference,5,VAT incl.,4174.5,-7748.88,curve
+A,A  small villa,reference,5,VAT incl.,4232.0,-8036.38,curve
+A,A  small villa,reference,5,VAT incl.,4289.5,-8323.88,curve
+A,A  small villa,reference,5,VAT incl.,4347.0,-8611.38,curve
+A,A  small villa,reference,5,VAT incl.,4404.5,-8898.88,curve
+A,A  small villa,reference,5,VAT incl.,4462.0,-9186.38,curve
+A,A  small villa,reference,5,VAT incl.,4519.5,-9473.88,curve
+A,A  small villa,reference,5,VAT incl.,4577.0,-9761.38,curve
+A,A  small villa,reference,5,VAT incl.,4634.5,-10048.88,curve
+A,A  small villa,reference,5,VAT incl.,4692.0,-10336.38,curve
+A,A  small villa,reference,5,VAT incl.,4749.5,-10623.88,curve
+A,A  small villa,reference,5,VAT incl.,4807.0,-10911.38,curve
+A,A  small villa,reference,5,VAT incl.,4864.5,-11198.88,curve
+A,A  small villa,reference,5,VAT incl.,4922.0,-11486.38,curve
+A,A  small villa,reference,5,VAT incl.,4979.5,-11773.88,curve
+A,A  small villa,reference,5,VAT incl.,5037.0,-12061.38,curve
+A,A  small villa,reference,5,VAT incl.,5094.5,-12348.88,curve
+A,A  small villa,reference,5,VAT incl.,5152.0,-12636.38,curve
+A,A  small villa,reference,5,VAT incl.,5209.5,-12923.88,curve
+A,A  small villa,reference,5,VAT incl.,5267.0,-13211.38,curve
+A,A  small villa,reference,5,VAT incl.,5324.5,-13498.88,curve
+A,A  small villa,reference,5,VAT incl.,5382.0,-13786.38,curve
+A,A  small villa,reference,5,VAT incl.,5439.5,-14073.88,curve
+A,A  small villa,reference,5,VAT incl.,5497.0,-14361.38,curve
+A,A  small villa,reference,5,VAT incl.,5554.5,-14648.88,curve
+A,A  small villa,reference,5,VAT incl.,5612.0,-14936.38,curve
+A,A  small villa,reference,5,VAT incl.,5669.5,-15223.88,curve
+A,A  small villa,reference,5,VAT incl.,5727.0,-15511.38,curve
+A,A  small villa,reference,5,VAT incl.,5784.5,-15798.88,curve
+A,A  small villa,reference,5,VAT incl.,5842.0,-16086.38,curve
+A,A  small villa,reference,5,VAT incl.,5899.5,-16373.88,curve
+A,A  small villa,reference,5,VAT incl.,5957.0,-16661.38,curve
+A,A  small villa,reference,5,VAT incl.,6014.5,-16948.88,curve
+A,A  small villa,reference,5,VAT incl.,6072.0,-17236.38,curve
+A,A  small villa,reference,5,VAT incl.,2624.72,0.0,breakeven
+A,A  small villa,reference,5,VAT incl.,4347.0,-8611.38,placeholder
+B,B  mid villa,reference,10,VAT incl.,2461.0,735.18,curve
+B,B  mid villa,reference,10,VAT incl.,2518.5,160.18,curve
+B,B  mid villa,reference,10,VAT incl.,2576.0,-414.82,curve
+B,B  mid villa,reference,10,VAT incl.,2633.5,-989.82,curve
+B,B  mid villa,reference,10,VAT incl.,2691.0,-1564.82,curve
+B,B  mid villa,reference,10,VAT incl.,2748.5,-2139.82,curve
+B,B  mid villa,reference,10,VAT incl.,2806.0,-2714.82,curve
+B,B  mid villa,reference,10,VAT incl.,2863.5,-3289.82,curve
+B,B  mid villa,reference,10,VAT incl.,2921.0,-3864.82,curve
+B,B  mid villa,reference,10,VAT incl.,2978.5,-4439.82,curve
+B,B  mid villa,reference,10,VAT incl.,3036.0,-5014.82,curve
+B,B  mid villa,reference,10,VAT incl.,3093.5,-5589.82,curve
+B,B  mid villa,reference,10,VAT incl.,3151.0,-6164.82,curve
+B,B  mid villa,reference,10,VAT incl.,3208.5,-6739.82,curve
+B,B  mid villa,reference,10,VAT incl.,3266.0,-7314.82,curve
+B,B  mid villa,reference,10,VAT incl.,3323.5,-7889.82,curve
+B,B  mid villa,reference,10,VAT incl.,3381.0,-8464.82,curve
+B,B  mid villa,reference,10,VAT incl.,3438.5,-9039.82,curve
+B,B  mid villa,reference,10,VAT incl.,3496.0,-9614.82,curve
+B,B  mid villa,reference,10,VAT incl.,3553.5,-10189.82,curve
+B,B  mid villa,reference,10,VAT incl.,3611.0,-10764.82,curve
+B,B  mid villa,reference,10,VAT incl.,3668.5,-11339.82,curve
+B,B  mid villa,reference,10,VAT incl.,3726.0,-11914.82,curve
+B,B  mid villa,reference,10,VAT incl.,3783.5,-12489.82,curve
+B,B  mid villa,reference,10,VAT incl.,3841.0,-13064.82,curve
+B,B  mid villa,reference,10,VAT incl.,3898.5,-13639.82,curve
+B,B  mid villa,reference,10,VAT incl.,3956.0,-14214.82,curve
+B,B  mid villa,reference,10,VAT incl.,4013.5,-14789.82,curve
+B,B  mid villa,reference,10,VAT incl.,4071.0,-15364.82,curve
+B,B  mid villa,reference,10,VAT incl.,4128.5,-15939.82,curve
+B,B  mid villa,reference,10,VAT incl.,4186.0,-16514.82,curve
+B,B  mid villa,reference,10,VAT incl.,4243.5,-17089.82,curve
+B,B  mid villa,reference,10,VAT incl.,4301.0,-17664.82,curve
+B,B  mid villa,reference,10,VAT incl.,4358.5,-18239.82,curve
+B,B  mid villa,reference,10,VAT incl.,4416.0,-18814.82,curve
+B,B  mid villa,reference,10,VAT incl.,4473.5,-19389.82,curve
+B,B  mid villa,reference,10,VAT incl.,4531.0,-19964.82,curve
+B,B  mid villa,reference,10,VAT incl.,4588.5,-20539.82,curve
+B,B  mid villa,reference,10,VAT incl.,4646.0,-21114.82,curve
+B,B  mid villa,reference,10,VAT incl.,4703.5,-21689.82,curve
+B,B  mid villa,reference,10,VAT incl.,4761.0,-22264.82,curve
+B,B  mid villa,reference,10,VAT incl.,4818.5,-22839.82,curve
+B,B  mid villa,reference,10,VAT incl.,4876.0,-23414.82,curve
+B,B  mid villa,reference,10,VAT incl.,4933.5,-23989.82,curve
+B,B  mid villa,reference,10,VAT incl.,4991.0,-24564.82,curve
+B,B  mid villa,reference,10,VAT incl.,5048.5,-25139.82,curve
+B,B  mid villa,reference,10,VAT incl.,5106.0,-25714.82,curve
+B,B  mid villa,reference,10,VAT incl.,5163.5,-26289.82,curve
+B,B  mid villa,reference,10,VAT incl.,5221.0,-26864.82,curve
+B,B  mid villa,reference,10,VAT incl.,5278.5,-27439.82,curve
+B,B  mid villa,reference,10,VAT incl.,5336.0,-28014.82,curve
+B,B  mid villa,reference,10,VAT incl.,5393.5,-28589.82,curve
+B,B  mid villa,reference,10,VAT incl.,5451.0,-29164.82,curve
+B,B  mid villa,reference,10,VAT incl.,5508.5,-29739.82,curve
+B,B  mid villa,reference,10,VAT incl.,5566.0,-30314.82,curve
+B,B  mid villa,reference,10,VAT incl.,5623.5,-30889.82,curve
+B,B  mid villa,reference,10,VAT incl.,5681.0,-31464.82,curve
+B,B  mid villa,reference,10,VAT incl.,5738.5,-32039.82,curve
+B,B  mid villa,reference,10,VAT incl.,5796.0,-32614.82,curve
+B,B  mid villa,reference,10,VAT incl.,5853.5,-33189.82,curve
+B,B  mid villa,reference,10,VAT incl.,5911.0,-33764.82,curve
+B,B  mid villa,reference,10,VAT incl.,2534.52,0.0,breakeven
+B,B  mid villa,reference,10,VAT incl.,4186.0,-16514.82,placeholder
+B,B  mid villa,npv_max,3,VAT incl.,2836.67,5259.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,2894.17,5086.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,2951.67,4914.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3009.17,4741.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3066.67,4569.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3124.17,4396.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3181.67,4224.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3239.17,4051.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3296.67,3879.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3354.17,3706.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3411.67,3534.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3469.17,3361.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3526.67,3189.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3584.17,3016.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3641.67,2844.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3699.17,2671.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3756.67,2499.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3814.17,2326.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3871.67,2154.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,3929.17,1981.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,3986.67,1809.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,4044.17,1636.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,4101.67,1464.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,4159.17,1291.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,4216.67,1119.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,4274.17,946.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,4331.67,774.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,4389.17,601.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,4446.67,429.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,4504.17,256.85,curve
+B,B  mid villa,npv_max,3,VAT incl.,4561.67,84.35,curve
+B,B  mid villa,npv_max,3,VAT incl.,4619.17,-88.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,4676.67,-260.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,4734.17,-433.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,4791.67,-605.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,4849.17,-778.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,4906.67,-950.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,4964.17,-1123.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5021.67,-1295.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5079.17,-1468.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5136.67,-1640.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5194.17,-1813.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5251.67,-1985.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5309.17,-2158.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5366.67,-2330.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5424.17,-2503.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5481.67,-2675.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5539.17,-2848.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5596.67,-3020.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5654.17,-3193.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5711.67,-3365.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5769.17,-3538.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5826.67,-3710.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5884.17,-3883.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,5941.67,-4055.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,5999.17,-4228.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,6056.67,-4400.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,6114.17,-4573.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,6171.67,-4745.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,6229.17,-4918.15,curve
+B,B  mid villa,npv_max,3,VAT incl.,6286.67,-5090.65,curve
+B,B  mid villa,npv_max,3,VAT incl.,4589.78,0.0,breakeven
+B,B  mid villa,npv_max,3,VAT incl.,4561.67,84.35,placeholder
+C,C  large villa,reference,20,VAT incl.,2380.5,25764.69,curve
+C,C  large villa,reference,20,VAT incl.,2438.0,24614.69,curve
+C,C  large villa,reference,20,VAT incl.,2495.5,23464.69,curve
+C,C  large villa,reference,20,VAT incl.,2553.0,22314.69,curve
+C,C  large villa,reference,20,VAT incl.,2610.5,21164.69,curve
+C,C  large villa,reference,20,VAT incl.,2668.0,20014.69,curve
+C,C  large villa,reference,20,VAT incl.,2725.5,18864.69,curve
+C,C  large villa,reference,20,VAT incl.,2783.0,17714.69,curve
+C,C  large villa,reference,20,VAT incl.,2840.5,16564.69,curve
+C,C  large villa,reference,20,VAT incl.,2898.0,15414.69,curve
+C,C  large villa,reference,20,VAT incl.,2955.5,14264.69,curve
+C,C  large villa,reference,20,VAT incl.,3013.0,13114.69,curve
+C,C  large villa,reference,20,VAT incl.,3070.5,11964.69,curve
+C,C  large villa,reference,20,VAT incl.,3128.0,10814.69,curve
+C,C  large villa,reference,20,VAT incl.,3185.5,9664.69,curve
+C,C  large villa,reference,20,VAT incl.,3243.0,8514.69,curve
+C,C  large villa,reference,20,VAT incl.,3300.5,7364.69,curve
+C,C  large villa,reference,20,VAT incl.,3358.0,6214.69,curve
+C,C  large villa,reference,20,VAT incl.,3415.5,5064.69,curve
+C,C  large villa,reference,20,VAT incl.,3473.0,3914.69,curve
+C,C  large villa,reference,20,VAT incl.,3530.5,2764.69,curve
+C,C  large villa,reference,20,VAT incl.,3588.0,1614.69,curve
+C,C  large villa,reference,20,VAT incl.,3645.5,464.69,curve
+C,C  large villa,reference,20,VAT incl.,3703.0,-685.31,curve
+C,C  large villa,reference,20,VAT incl.,3760.5,-1835.31,curve
+C,C  large villa,reference,20,VAT incl.,3818.0,-2985.31,curve
+C,C  large villa,reference,20,VAT incl.,3875.5,-4135.31,curve
+C,C  large villa,reference,20,VAT incl.,3933.0,-5285.31,curve
+C,C  large villa,reference,20,VAT incl.,3990.5,-6435.31,curve
+C,C  large villa,reference,20,VAT incl.,4048.0,-7585.31,curve
+C,C  large villa,reference,20,VAT incl.,4105.5,-8735.31,curve
+C,C  large villa,reference,20,VAT incl.,4163.0,-9885.31,curve
+C,C  large villa,reference,20,VAT incl.,4220.5,-11035.31,curve
+C,C  large villa,reference,20,VAT incl.,4278.0,-12185.31,curve
+C,C  large villa,reference,20,VAT incl.,4335.5,-13335.31,curve
+C,C  large villa,reference,20,VAT incl.,4393.0,-14485.31,curve
+C,C  large villa,reference,20,VAT incl.,4450.5,-15635.31,curve
+C,C  large villa,reference,20,VAT incl.,4508.0,-16785.31,curve
+C,C  large villa,reference,20,VAT incl.,4565.5,-17935.31,curve
+C,C  large villa,reference,20,VAT incl.,4623.0,-19085.31,curve
+C,C  large villa,reference,20,VAT incl.,4680.5,-20235.31,curve
+C,C  large villa,reference,20,VAT incl.,4738.0,-21385.31,curve
+C,C  large villa,reference,20,VAT incl.,4795.5,-22535.31,curve
+C,C  large villa,reference,20,VAT incl.,4853.0,-23685.31,curve
+C,C  large villa,reference,20,VAT incl.,4910.5,-24835.31,curve
+C,C  large villa,reference,20,VAT incl.,4968.0,-25985.31,curve
+C,C  large villa,reference,20,VAT incl.,5025.5,-27135.31,curve
+C,C  large villa,reference,20,VAT incl.,5083.0,-28285.31,curve
+C,C  large villa,reference,20,VAT incl.,5140.5,-29435.31,curve
+C,C  large villa,reference,20,VAT incl.,5198.0,-30585.31,curve
+C,C  large villa,reference,20,VAT incl.,5255.5,-31735.31,curve
+C,C  large villa,reference,20,VAT incl.,5313.0,-32885.31,curve
+C,C  large villa,reference,20,VAT incl.,5370.5,-34035.31,curve
+C,C  large villa,reference,20,VAT incl.,5428.0,-35185.31,curve
+C,C  large villa,reference,20,VAT incl.,5485.5,-36335.31,curve
+C,C  large villa,reference,20,VAT incl.,5543.0,-37485.31,curve
+C,C  large villa,reference,20,VAT incl.,5600.5,-38635.31,curve
+C,C  large villa,reference,20,VAT incl.,5658.0,-39785.31,curve
+C,C  large villa,reference,20,VAT incl.,5715.5,-40935.31,curve
+C,C  large villa,reference,20,VAT incl.,5773.0,-42085.31,curve
+C,C  large villa,reference,20,VAT incl.,5830.5,-43235.31,curve
+C,C  large villa,reference,20,VAT incl.,3668.73,0.0,breakeven
+C,C  large villa,reference,20,VAT incl.,4105.5,-8735.31,placeholder
+C,C  large villa,npv_max,8,VAT incl.,2501.25,28822.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2558.75,28362.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2616.25,27902.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2673.75,27442.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2731.25,26982.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2788.75,26522.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2846.25,26062.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2903.75,25602.59,curve
+C,C  large villa,npv_max,8,VAT incl.,2961.25,25142.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3018.75,24682.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3076.25,24222.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3133.75,23762.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3191.25,23302.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3248.75,22842.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3306.25,22382.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3363.75,21922.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3421.25,21462.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3478.75,21002.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3536.25,20542.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3593.75,20082.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3651.25,19622.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3708.75,19162.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3766.25,18702.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3823.75,18242.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3881.25,17782.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3938.75,17322.59,curve
+C,C  large villa,npv_max,8,VAT incl.,3996.25,16862.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4053.75,16402.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4111.25,15942.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4168.75,15482.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4226.25,15022.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4283.75,14562.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4341.25,14102.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4398.75,13642.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4456.25,13182.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4513.75,12722.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4571.25,12262.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4628.75,11802.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4686.25,11342.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4743.75,10882.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4801.25,10422.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4858.75,9962.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4916.25,9502.59,curve
+C,C  large villa,npv_max,8,VAT incl.,4973.75,9042.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5031.25,8582.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5088.75,8122.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5146.25,7662.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5203.75,7202.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5261.25,6742.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5318.75,6282.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5376.25,5822.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5433.75,5362.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5491.25,4902.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5548.75,4442.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5606.25,3982.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5663.75,3522.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5721.25,3062.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5778.75,2602.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5836.25,2142.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5893.75,1682.59,curve
+C,C  large villa,npv_max,8,VAT incl.,5951.25,1222.59,curve
+C,C  large villa,npv_max,8,VAT incl.,6104.07,0.0,breakeven
+C,C  large villa,npv_max,8,VAT incl.,4226.25,15022.59,placeholder
+D,D  supermarket,reference,50,ex-VAT,2028.0,130753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2078.0,128253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2128.0,125753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2178.0,123253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2228.0,120753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2278.0,118253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2328.0,115753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2378.0,113253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2428.0,110753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2478.0,108253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2528.0,105753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2578.0,103253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2628.0,100753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2678.0,98253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2728.0,95753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2778.0,93253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2828.0,90753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2878.0,88253.44,curve
+D,D  supermarket,reference,50,ex-VAT,2928.0,85753.44,curve
+D,D  supermarket,reference,50,ex-VAT,2978.0,83253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3028.0,80753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3078.0,78253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3128.0,75753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3178.0,73253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3228.0,70753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3278.0,68253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3328.0,65753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3378.0,63253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3428.0,60753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3478.0,58253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3528.0,55753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3578.0,53253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3628.0,50753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3678.0,48253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3728.0,45753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3778.0,43253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3828.0,40753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3878.0,38253.44,curve
+D,D  supermarket,reference,50,ex-VAT,3928.0,35753.44,curve
+D,D  supermarket,reference,50,ex-VAT,3978.0,33253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4028.0,30753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4078.0,28253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4128.0,25753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4178.0,23253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4228.0,20753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4278.0,18253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4328.0,15753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4378.0,13253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4428.0,10753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4478.0,8253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4528.0,5753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4578.0,3253.44,curve
+D,D  supermarket,reference,50,ex-VAT,4628.0,753.44,curve
+D,D  supermarket,reference,50,ex-VAT,4678.0,-1746.56,curve
+D,D  supermarket,reference,50,ex-VAT,4728.0,-4246.56,curve
+D,D  supermarket,reference,50,ex-VAT,4778.0,-6746.56,curve
+D,D  supermarket,reference,50,ex-VAT,4828.0,-9246.56,curve
+D,D  supermarket,reference,50,ex-VAT,4878.0,-11746.56,curve
+D,D  supermarket,reference,50,ex-VAT,4928.0,-14246.56,curve
+D,D  supermarket,reference,50,ex-VAT,4978.0,-16746.56,curve
+D,D  supermarket,reference,50,ex-VAT,5028.0,-19246.56,curve
+D,D  supermarket,reference,50,ex-VAT,4643.07,0.0,breakeven
+D,D  supermarket,reference,50,ex-VAT,3528.0,55753.44,placeholder
+D,D  supermarket,npv_max,45,ex-VAT,2031.11,124069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2081.11,121819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2131.11,119569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2181.11,117319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2231.11,115069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2281.11,112819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2331.11,110569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2381.11,108319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2431.11,106069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2481.11,103819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2531.11,101569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2581.11,99319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2631.11,97069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2681.11,94819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2731.11,92569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2781.11,90319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2831.11,88069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2881.11,85819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2931.11,83569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,2981.11,81319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3031.11,79069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3081.11,76819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3131.11,74569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3181.11,72319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3231.11,70069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3281.11,67819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3331.11,65569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3381.11,63319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3431.11,61069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3481.11,58819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3531.11,56569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3581.11,54319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3631.11,52069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3681.11,49819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3731.11,47569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3781.11,45319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3831.11,43069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3881.11,40819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3931.11,38569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,3981.11,36319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4031.11,34069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4081.11,31819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4131.11,29569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4181.11,27319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4231.11,25069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4281.11,22819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4331.11,20569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4381.11,18319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4431.11,16069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4481.11,13819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4531.11,11569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4581.11,9319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4631.11,7069.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4681.11,4819.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4731.11,2569.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4781.11,319.85,curve
+D,D  supermarket,npv_max,45,ex-VAT,4831.11,-1930.15,curve
+D,D  supermarket,npv_max,45,ex-VAT,4881.11,-4180.15,curve
+D,D  supermarket,npv_max,45,ex-VAT,4931.11,-6430.15,curve
+D,D  supermarket,npv_max,45,ex-VAT,4981.11,-8680.15,curve
+D,D  supermarket,npv_max,45,ex-VAT,5031.11,-10930.15,curve
+D,D  supermarket,npv_max,45,ex-VAT,4788.22,0.0,breakeven
+D,D  supermarket,npv_max,45,ex-VAT,3531.11,56569.85,placeholder
+E,E  office/showroom,reference,20,ex-VAT,2070.0,25024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2120.0,24024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2170.0,23024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2220.0,22024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2270.0,21024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2320.0,20024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2370.0,19024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2420.0,18024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2470.0,17024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2520.0,16024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2570.0,15024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2620.0,14024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2670.0,13024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2720.0,12024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2770.0,11024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2820.0,10024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2870.0,9024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2920.0,8024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,2970.0,7024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3020.0,6024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3070.0,5024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3120.0,4024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3170.0,3024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3220.0,2024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3270.0,1024.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3320.0,24.3,curve
+E,E  office/showroom,reference,20,ex-VAT,3370.0,-975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3420.0,-1975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3470.0,-2975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3520.0,-3975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3570.0,-4975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3620.0,-5975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3670.0,-6975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3720.0,-7975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3770.0,-8975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3820.0,-9975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3870.0,-10975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3920.0,-11975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3970.0,-12975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4020.0,-13975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4070.0,-14975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4120.0,-15975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4170.0,-16975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4220.0,-17975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4270.0,-18975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4320.0,-19975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4370.0,-20975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4420.0,-21975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4470.0,-22975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4520.0,-23975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4570.0,-24975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4620.0,-25975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4670.0,-26975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4720.0,-27975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4770.0,-28975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4820.0,-29975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4870.0,-30975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4920.0,-31975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,4970.0,-32975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,5020.0,-33975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,5070.0,-34975.7,curve
+E,E  office/showroom,reference,20,ex-VAT,3321.21,0.0,breakeven
+E,E  office/showroom,reference,20,ex-VAT,3570.0,-4975.7,placeholder
+E,E  office/showroom,npv_max,10,ex-VAT,2140.0,18742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2190.0,18242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2240.0,17742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2290.0,17242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2340.0,16742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2390.0,16242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2440.0,15742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2490.0,15242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2540.0,14742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2590.0,14242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2640.0,13742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2690.0,13242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2740.0,12742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2790.0,12242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2840.0,11742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2890.0,11242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2940.0,10742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,2990.0,10242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3040.0,9742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3090.0,9242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3140.0,8742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3190.0,8242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3240.0,7742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3290.0,7242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3340.0,6742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3390.0,6242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3440.0,5742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3490.0,5242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3540.0,4742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3590.0,4242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3640.0,3742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3690.0,3242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3740.0,2742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3790.0,2242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3840.0,1742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3890.0,1242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3940.0,742.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,3990.0,242.56,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4040.0,-257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4090.0,-757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4140.0,-1257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4190.0,-1757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4240.0,-2257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4290.0,-2757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4340.0,-3257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4390.0,-3757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4440.0,-4257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4490.0,-4757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4540.0,-5257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4590.0,-5757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4640.0,-6257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4690.0,-6757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4740.0,-7257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4790.0,-7757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4840.0,-8257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4890.0,-8757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4940.0,-9257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4990.0,-9757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,5040.0,-10257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,5090.0,-10757.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,5140.0,-11257.44,curve
+E,E  office/showroom,npv_max,10,ex-VAT,4014.26,0.0,breakeven
+E,E  office/showroom,npv_max,10,ex-VAT,3640.0,3742.56,placeholder
